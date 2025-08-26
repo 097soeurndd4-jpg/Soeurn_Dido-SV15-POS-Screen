@@ -1,0 +1,45 @@
+body {
+  margin-top: 20px;
+}
+.product-card {
+  width: 100%;
+
+  margin-top: 30px;
+}
+img {
+  width: 100px;
+  height: 100px;
+}
+
+#total_usa {
+  color: red;
+}
+#total_khr{
+  color: red;
+}
+
+#receive_usa {
+  border: solid 2px rgb(255, 208, 0);
+  font-size: 30px;
+  width: 100%;
+  text-align: right;
+  background-color: #ccc;
+  border-radius: 10px;
+}
+
+#cancel {
+  text-align: center;
+  color: rgb(0, 0, 0);
+  background-color: rgb(255, 252, 88);;
+  font-size: 30px;
+  cursor: pointer;
+  border-radius:50px;
+}
+#payment {
+  color: white;
+  text-align: center;
+  background-color:rgb(0, 143, 195);
+  font-size: 30px;
+  cursor: pointer;
+  border-radius: 50px;
+}
